@@ -1,0 +1,9 @@
+<div id="container">
+    @for (item of data; track $index) {
+    <!--<h1>{{item.name}}</h1>-->
+
+    <!--<img [src]="item.image"/>-->
+    <!--<img src="{{item.image}}"/>-->
+        <app-char-card [item]="item"></app-char-card>
+}
+</div>

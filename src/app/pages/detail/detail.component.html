@@ -1,0 +1,25 @@
+<div id="detail-container" *ngIf="detailCharacter; else loading">
+  <div class="card">
+    <div class="image-holder">
+      <img [src]="detailCharacter.image" [alt]="detailCharacter.name">
+    </div>
+    <div class="info-holder">
+      <h1>{{ detailCharacter.name }}</h1>
+      <p class="desc">{{ detailCharacter.description }}</p>
+
+      <div class="stats">
+        <p><strong>Race:</strong> {{ detailCharacter.race }}</p>
+        <p><strong>Gender:</strong> {{ detailCharacter.gender }}</p>
+        <p><strong>Base KI:</strong> {{ detailCharacter.ki }}</p>
+        <p><strong>Total KI:</strong> {{ detailCharacter.maxKi }}</p>
+        <p><strong>Affiliation:</strong> {{ detailCharacter.affiliation }}</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<ng-template #loading>
+  <div class="loading">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/b/b1/Loading_icon.gif" alt="loading">
+  </div>
+</ng-template>
